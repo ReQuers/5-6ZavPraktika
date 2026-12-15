@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Олександр Колеснік — розробник</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#top">&lt;Колеснік/&gt;</a>
+  <nav id="nav">
+    <a href="#about">Про мене</a>
+    <a href="#projects">Мої проєкти</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+  <div class="header-buttons">
+    <button id="theme-btn" aria-label="Перемкнути світлу й темну тему" title="Перемкнути тему">
+      <span class="theme-circle" aria-hidden="true"></span>
+      <span class="theme-moon" aria-hidden="true"></span>
+    </button>
+    <button id="burger" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero fade">
+    <div>
+      <h1>Олександр Колеснік</h1>
+      <p>Розробник із інженерним підходом</p>
+      <p>Пишу на C#, Java та C++, створюю вебінтерфейси й досліджую Rust та Zig.</p>
+      <a class="btn" href="#about">Дізнатися більше</a>
+    </div>
+    <div class="language-marquee" role="img" aria-label="JavaScript, HTML, CSS, C#, Java, C++, SQL, Rust та Zig">
+      <div class="language-track">
+        <div class="language-group">
+          <div class="language-item"><img src="img/javascript.svg" alt=""><span>JavaScript</span></div>
+          <div class="language-item"><img src="img/html5.svg" alt=""><span>HTML</span></div>
+          <div class="language-item"><img src="img/css3.svg" alt=""><span>CSS</span></div>
+          <div class="language-item"><img src="img/csharp.svg" alt=""><span>C#</span></div>
+          <div class="language-item"><img src="img/java.svg" alt=""><span>Java</span></div>
+          <div class="language-item"><img src="img/cpp.svg" alt=""><span>C++</span></div>
+          <div class="language-item"><img src="img/sql.svg" alt=""><span>SQL</span></div>
+          <div class="language-item"><img class="rust-logo" src="img/rust.svg" alt=""><span>Rust</span></div>
+          <div class="language-item"><img src="img/zig.svg" alt=""><span>Zig</span></div>
+        </div>
+        <div class="language-group" aria-hidden="true">
+          <div class="language-item"><img src="img/javascript.svg" alt=""><span>JavaScript</span></div>
+          <div class="language-item"><img src="img/html5.svg" alt=""><span>HTML</span></div>
+          <div class="language-item"><img src="img/css3.svg" alt=""><span>CSS</span></div>
+          <div class="language-item"><img src="img/csharp.svg" alt=""><span>C#</span></div>
+          <div class="language-item"><img src="img/java.svg" alt=""><span>Java</span></div>
+          <div class="language-item"><img src="img/cpp.svg" alt=""><span>C++</span></div>
+          <div class="language-item"><img src="img/sql.svg" alt=""><span>SQL</span></div>
+          <div class="language-item"><img class="rust-logo" src="img/rust.svg" alt=""><span>Rust</span></div>
+          <div class="language-item"><img src="img/zig.svg" alt=""><span>Zig</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="fade">
+    <h2>Про мене</h2>
+    <div class="about">
+      <div class="avatar">ОК</div>
+      <div>
+        <p>Мене цікавить програмна інженерія: як влаштовані системи, мови та інструменти — від баз даних і вебу до низькорівневої графіки.</p>
+        <p>Працюю з C#, Java, C++, JavaScript, HTML, CSS, SQL і Git. Зараз вивчаю Rust та Zig; мої публічні репозиторії — це навчальні спроби й експерименти, а не готові продукти.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade">
+    <h2>Проєкти та експерименти</h2>
+    <div class="grid">
+      <article class="card" tabindex="0" data-title="Raylib_Rs" data-desc="Невеликий калькулятор із графічним інтерфейсом Raylib, написаний на Rust.">
+        <small class="project-type">Rust · Raylib експеримент</small>
+        <h3>Raylib_Rs</h3>
+        <p>Калькулятор із графічним інтерфейсом на Rust</p>
+        <a class="project-link" href="https://github.com/ReQuers/Raylib_Rs" target="_blank" rel="noopener noreferrer">Відкрити репозиторій ↗</a>
+      </article>
+      <article class="card" tabindex="0" data-title="Ralib_Zig" data-desc="Експеримент із графічним калькулятором на Zig та Raylib.">
+        <small class="project-type">Zig · Raylib експеримент</small>
+        <h3>Ralib_Zig</h3>
+        <p>Графічний калькулятор на Zig та Raylib</p>
+        <a class="project-link" href="https://github.com/ReQuers/Ralib_Zig" target="_blank" rel="noopener noreferrer">Відкрити репозиторій ↗</a>
+      </article>
+      <article class="card" tabindex="0" data-title="Raylib_Cpp" data-desc="Проба створення калькулятора з введенням виразу та показом результату у вікні Raylib.">
+        <small class="project-type">C++ · Raylib експеримент</small>
+        <h3>Raylib_Cpp</h3>
+        <p>Калькулятор із графічним вікном Raylib</p>
+        <a class="project-link" href="https://github.com/ReQuers/Raylib_Cpp" target="_blank" rel="noopener noreferrer">Відкрити репозиторій ↗</a>
+      </article>
+      <article class="card" tabindex="0" data-title="LR6-CrossPlatform-" data-desc="Публічний навчальний Java-проєкт, структурований навколо моделей і DAO.">
+        <small class="project-type">Java · навчальний проєкт</small>
+        <h3>LR6-CrossPlatform-</h3>
+        <p>Java-проєкт із моделями та шаром доступу до даних</p>
+        <a class="project-link" href="https://github.com/ReQuers/LR6-CrossPlatform-" target="_blank" rel="noopener noreferrer">Відкрити репозиторій ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacts" class="fade">
+    <h2>Контакти</h2>
+    <form id="form">
+      <input id="email" type="email" placeholder="Ваш email" required>
+      <textarea id="msg" rows="5" placeholder="Повідомлення" minlength="10" required></textarea>
+      <button class="btn" type="submit">Надіслати</button>
+      <p id="ok" class="ok"></p>
+    </form>
+    <p class="contact-info">
+      Email: <a href="mailto:kolesnik.oleksandr.ipz@rshu.edu.ua">kolesnik.oleksandr.ipz@rshu.edu.ua</a> |
+      <a href="https://github.com/ReQuers" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Олександр Колеснік</span>
+  <a href="#top">⬆ Догори</a>
+</footer>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <h3 id="m-title"></h3>
+    <p id="m-desc"></p>
+    <button id="m-close" class="btn">Закрити</button>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
